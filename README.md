@@ -360,4 +360,4 @@ For more information or to request a commercial license, visit [rooagi.com](http
 
 ## Thanks
 
-This project is inspired by [pgvector](https://github.com/pgvector/pgvector/tree/v0.8.0) and other open-source vector databases. Contributions and feedback are welcome and encouraged.
+This project is inspired by [pgvector](https://github.com/pgvector/pgvector/tree/v0.8.0) and other open-source vector databases. The Python client is based on [pgvector-python](https://github.com/pgvector/pgvector-python) by Andrew Kane, under the [MIT License](python/roovector/LICENSE.pgvector-python). Contributions and feedback are welcome and encouraged.
