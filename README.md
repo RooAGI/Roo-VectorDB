@@ -358,6 +358,18 @@ You can start building with ROOAGI right away using the Evaluation License, whic
 For more information or to request a commercial license, visit [rooagi.com](https://rooagi.com/).
 
 
+## Credit
+
+**Please credit RooAGI when you use Roo-VectorDB**, also in an online service or inside your
+company. You can copy this line:
+
+```md
+Powered by [Roo-VectorDB](https://github.com/RooAGI/Roo-VectorDB) from [RooAGI](https://www.rooagi.com)
+```
+
+If you give others a copy, include the [LICENSE](LICENSE) and the [NOTICE](NOTICE).
+
+
 ## Thanks
 
 This project is inspired by [pgvector](https://github.com/pgvector/pgvector/tree/v0.8.0) and other open-source vector databases. The Python client is based on [pgvector-python](https://github.com/pgvector/pgvector-python) by Andrew Kane, under the [MIT License](python/roovector/LICENSE.pgvector-python). Contributions and feedback are welcome and encouraged.

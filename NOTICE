@@ -1,9 +1,16 @@
 RooAGI Roo-VectorDB
 Copyright 2025-2026 RooAGI Corporation
 
-This product includes Roo-VectorDB, developed by RooAGI
+This product includes Roo-VectorDB, developed by RooAGI Corporation
 (https://www.rooagi.com).
 https://github.com/RooAGI/Roo-VectorDB
+
+Please credit RooAGI where your users can see it, also if you use Roo-VectorDB
+in an online service or inside your company. For example:
+
+    Powered by Roo-VectorDB from RooAGI (https://github.com/RooAGI/Roo-VectorDB)
+
+This is a request, and does not change the terms of the license.
 
 The Python client in python/roovector is based on pgvector-python 0.4.0
 (https://github.com/pgvector/pgvector-python), with changed names.
